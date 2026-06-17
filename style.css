@@ -1,0 +1,146 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  background:#111;
+  color:white;
+  font-family:sans-serif;
+  text-align:center;
+}
+
+.title{
+  margin-top:30px;
+  font-size:55px;
+  font-weight:bold;
+}
+
+.sub{
+  margin-top:15px;
+  color:#aaa;
+  font-size:18px;
+}
+
+.main-img{
+  width:850px;
+  margin-top:40px;
+  margin-bottom:50px;
+}
+
+.container{
+  width:90%;
+  max-width:1200px;
+  margin:auto;
+  padding:50px 0;
+  text-align:left;
+}
+
+.page-title{
+  font-size:50px;
+  margin-bottom:40px;
+}
+
+.exercise{
+  background:#1e1e1e;
+  padding:25px;
+  border-radius:18px;
+  margin-bottom:20px;
+}
+
+.exercise h2{
+  color:#00ffaa;
+  margin-bottom:12px;
+  font-size:28px;
+}
+
+.exercise p{
+  margin-bottom:8px;
+  color:#ddd;
+  line-height:1.6;
+}
+
+.summary{
+  margin-top:40px;
+  background:#191919;
+  border-left:6px solid #00ffaa;
+  padding:30px;
+  border-radius:15px;
+}
+
+.summary h2{
+  margin-bottom:20px;
+  color:#00ffaa;
+}
+
+.summary p{
+  margin-bottom:10px;
+  line-height:1.7;
+}
+
+
+/* 햄버거 버튼 */
+
+.hamburger{
+  position:fixed;
+  top:20px;
+  left:20px;
+
+  width:50px;
+  height:50px;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  background:#1e1e1e;
+  border:1px solid #333;
+  border-radius:10px;
+
+  color:white;
+  font-size:28px;
+  cursor:pointer;
+
+  z-index:2000;
+}
+
+/* 사이드 메뉴 */
+
+.side-menu{
+  position:fixed;
+  top:0;
+  left:-260px;
+
+  width:250px;
+  height:100%;
+
+  background:#181818;
+
+  padding-top:80px;
+
+  display:flex;
+  flex-direction:column;
+
+  transition:0.3s ease;
+
+  z-index:1500;
+}
+
+.side-menu.open{
+  left:0;
+}
+
+.side-menu a{
+  padding:16px 24px;
+
+  color:white;
+  text-decoration:none;
+
+  border-bottom:1px solid #2a2a2a;
+}
+
+.side-menu a:hover{
+  background:#00ffaa;
+  color:black;
+}

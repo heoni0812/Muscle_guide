@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muscle Guide</title>
+
+  <link rel="stylesheet"href="style.css">
+
+  <style> 
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      overflow:hidden;
+      height:100vh;
+
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      justify-content:flex-start;
+
+      background:#0f0f0f;
+      color:white;
+      font-family:Arial, sans-serif;
+    }
+
+    .title{
+      margin-top:10px;
+      font-size:42px;
+      letter-spacing:2px;
+    }
+
+    .sub{
+      margin-top:8px;
+      font-size:15px;
+      color:#bdbdbd;
+    }
+
+    .menu{
+      margin-top:20px;
+
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      gap:10px;
+
+      width:90%;
+    }
+
+    .menu a{
+      padding:12px 22px;
+      font-size:16px;
+
+      text-decoration:none;
+      color:white;
+
+      background:#1e1e1e;
+      border:1px solid #333;
+      border-radius:12px;
+
+      transition:0.2s;
+    }
+
+    .menu a:hover{
+      background:#ff4d4d;
+      transform:translateY(-2px);
+    }
+
+    .img-wrap{
+      flex:1;
+
+      width:100%;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+
+      padding:10px;
+      overflow:hidden;
+    }
+
+    .main-img{
+      max-width:100%;
+      max-height:100%;
+
+      width:auto;
+      height:auto;
+
+      object-fit:contain;
+    }
+
+  </style>
+
+</head>
+<body>
+  <div class="hamburger" onclick="toggleMenu()">
+  ☰
+</div>
+
+<div id="sideMenu" class="side-menu">
+  <a href="index.html">메인</a>
+  <a href="back.html">등</a>
+  <a href="chest.html">가슴</a>
+  <a href="shoulder.html">어깨</a>
+  <a href="triceps.html">삼두</a>
+  <a href="biceps.html">이두</a>
+  <a href="abs.html">복근</a>
+  <a href="thigh.html">허벅지</a>
+  <a href="calf.html">종아리</a>
+</div>
+
+<script>
+function toggleMenu() {
+  document.getElementById("sideMenu").classList.toggle("open");
+}
+</script>
+  <h1 class="title">MUSCLE GUIDE</h1>
+
+  <div class="img-wrap">
+    <img src="muscle.png" class="main-img">
+  </div>
+
+</body>
+</html>
